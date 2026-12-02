@@ -1,0 +1,1 @@
+This function will loop in the array of objects and will return the lowest value of the price properity with availability set to true 
